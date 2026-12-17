@@ -1,0 +1,6 @@
+{
+  "name": "Depósito Baratão — Materiais de Construção",
+  "description": "Tudo para sua obra do começo ao acabamento. Loja de materiais de construção na Avenida Saul Elkind, 4005, Londrina - PR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
